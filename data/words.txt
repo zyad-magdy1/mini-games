@@ -1,0 +1,8 @@
+planet
+library
+computer
+python
+university
+keyboard
+database
+program

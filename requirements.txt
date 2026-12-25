@@ -1,0 +1,3 @@
+# The application runs with the Python standard library only.
+# Optional: install to build richer charts in a future dashboard extension.
+matplotlib>=3.7
